@@ -15,8 +15,8 @@ database/login.accdb
 - first_login (Yes/No)
 
 exp:
-- admin / admin123 / Yes
-- nadir / 1234 / Yes
+- MI / qwertyu / Yes
+- mohammed / 2000 / Yes
 
 ---
 
